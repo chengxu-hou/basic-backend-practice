@@ -1,5 +1,6 @@
 package com.sky.controller.admin;
 
+import com.sky.constant.MessageConstant;
 import com.sky.result.Result;
 import com.sky.utils.LocalFileUtil;
 import io.swagger.annotations.Api;
@@ -33,6 +34,7 @@ public class CommonController {
     @ApiOperation("文件上传")
     public Result<String> upload(@RequestPart("file") MultipartFile file) {
         log.info("文件上传：{}", file);
+
         try {
             // 1. 调用工具类上传文件并获取生成的文件名
             String fileName = localFileUtil.upload(file);
@@ -44,7 +46,8 @@ public class CommonController {
             return Result.success(filePath);
         } catch (Exception e) {
             log.error("文件上传失败：{}", e.getMessage());
-            return Result.error("文件上传失败");
+            return Result.error(MessageConstant.UPLOAD_FAILED);
         }
+
     }
 }
