@@ -44,6 +44,7 @@ sky:
     admin-token-name: token
     user-secret-key: itheima
     user-ttl: 72000000000000
+    user-token-name: authentication
 
   # 定义本地存放图片的路径
   local:
