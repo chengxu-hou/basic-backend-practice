@@ -35,7 +35,7 @@
         order by create_time desc
     </select>
 
-    <update id="update">
+    <update id="update" parameterType="setmeal">
         update setmeal
         <set>
             <if test="categoryId != null">category_id = #{categoryId},</if>
