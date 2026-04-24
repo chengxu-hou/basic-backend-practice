@@ -1,6 +1,7 @@
 package com.sky.controller.user;
 
 import com.sky.result.Result;
+import com.sky.service.ShoppingCartService;
 import io.swagger.annotations.Api;
 import io.swagger.annotations.ApiOperation;
 import lombok.extern.slf4j.Slf4j;
@@ -18,6 +19,8 @@ public class ShopController {
 
     @Autowired
     private RedisTemplate redisTemplate;
+    @Autowired
+    private ShoppingCartService shoppingCartService;
 
     /**
      * 获取店铺的营业状态
