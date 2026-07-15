@@ -48,7 +48,7 @@ sky:
 
   # 定义本地存放图片的路径
   local:
-    path: D:/JavaProjects/SkyTakeOut/uploads/
+    path: ./uploads/
 
   wechat:
     appid: ${sky.wechat.appid}
